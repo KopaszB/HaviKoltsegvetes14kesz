@@ -1,0 +1,17 @@
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\bin\Debug\KoltsegvetesTervezo.exe.config
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\bin\Debug\KoltsegvetesTervezo.exe
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\bin\Debug\KoltsegvetesTervezo.pdb
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo.csprojAssemblyReference.cache
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\MainWindow.g.cs
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\App.g.cs
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo_MarkupCompile.cache
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo_MarkupCompile.lref
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\MainWindow.baml
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo.g.resources
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo.Properties.Resources.resources
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo.csproj.GenerateResource.cache
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo.csproj.CoreCompileInputs.cache
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo.exe
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo.pdb
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\bin\Debug\NetworkHelper.dll
+C:\Users\Kopasz.Bela\source\repos\KoltsegvetesTervezo\KoltsegvetesTervezo\obj\Debug\KoltsegvetesTervezo.csproj.CopyComplete
